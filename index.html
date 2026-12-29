@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vending Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="logo">
+                <img src="Asset/vending logo.png" alt="Vendly Logo">
+                <span>Vendly</span>
+            </div>
+           <div class="header-actions">
+                <span class="simulator-status">SIMULATOR ONLINE</span>
+                <button id="help-button" type="button">Help</button>
+                <button id="reset-button" type="button">Reset Machine</button>
+            </div>
+        </div>
+        <div class="hero-copy">
+          <p class="hero-label">SELF SERVICE  · INDIA</p>
+          <h1>A little somthing,<br><em>on the go.</em></h1>
+          <p class="hero-description">
+            Choose a favourite, Drop in a few Rupees, and let the machine do the Rest.
+          </p>
+        </div>
+  </header>
+    <main class="layout">
+        <div class="machine-panel">
+
+        <section id="products">
+            <p class="section-label">01 / PICK A SNACK</p>
+            <h2>What Sounds Good?</h2>
+
+            <div class="product-list">
+                <article class="product-card" data-product-id="1">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 5</span> 
+                      <img src="Asset/apple.png" alt="Juice">
+                    </div>
+                    <div class="product-info">
+                    <h3>Apple Juice</h3>
+                    <div class="product-details">
+                    <span>₹35</span>
+                    </div>
+                    <button data-name="Apple Juice" data-price="35">
+                        Select
+                    </button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="2">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 7</span> 
+                      <img src="Asset/chips.png" alt="Chips">
+                    </div>
+                    <div class="product-info">
+                    <h3>Chips</h3>
+                    <div class="product-details">
+                    <span>₹20</span>
+                    </div>
+                    <button data-name="Chips" data-price="20">
+                        Select
+                    </button>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="3">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 0</span> 
+                      <img src="Asset/water.png" alt="Water">
+                    </div>
+                    <div class="product-info">
+                    <h3>Water</h3>
+                    <div class="product-details">
+                    <span>₹15</span>
+                    </div>
+                    <button type="button" disabled>Out of Stock</button>
+                </article>
+
+                <article class="product-card" data-product-id="4">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 4</span> 
+                      <img src="Asset/chocolate.png" alt="Chocolate">
+                    </div>
+                    <div class="product-info">
+                    <h3>Chocolate</h3>
+                    <div class="product-details">
+                    <span>₹25</span>
+                    </div>
+                    <button type="button" data-name="Chocolate" data-price="25">Select</button>
+                </article>
+
+                <article class="product-card" data-product-id="5">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 6</span> 
+                      <img src="Asset/biscuit.png" alt="Biscuit">
+                    </div>
+                    <div class="product-info">
+                    <h3>Biscuit</h3>
+                    <div class="product-details">
+                    <span>₹10</span>
+                    </div>
+                    <button type="button" data-name="Biscuit" data-price="10">Select</button>
+                </article>
+
+                <article class="product-card" data-product-id="6">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 2</span> 
+                      <img src="Asset/lemon.png" alt="Lemon Soda">
+                    </div>
+                    <div class="product-info">
+                    <h3>Lemon Soda</h3>
+                    <div class="product-details">
+                    <span>₹30</span>
+                    </div>
+                    <button type="button" data-name="Lemon Soda" data-price="30">Select</button>
+                </article>
+
+                <article class="product-card" data-product-id="7">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 3</span> 
+                      <img src="Asset/popcorn.png" alt="Popcorn">
+                    </div>
+                    <div class="product-info">
+                    <h3>Popcorn</h3>
+                    <div class="product-details">
+                    <span>₹40</span>
+                    </div>
+                    <button type="button" data-name="Popcorn" data-price="40">Select</button>
+                </article> 
+
+                <article class="product-card" data-product-id="8">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 8</span> 
+                      <img src="Asset/pepsi.png" alt="Pepsi">
+                    </div>
+                    <div class="product-info">
+                    <h3>Pepsi</h3>
+                    <div class="product-details">
+                    <span>₹50</span>
+                    </div>
+                    <button type="button" data-name="Pepsi" data-price="50">Select</button>
+                </article> 
+
+                <article class="product-card" data-product-id="9">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 1</span> 
+                      <img src="Asset/drink.png" alt="Energy Drink">
+                    </div>
+                    <div class="product-info">
+                    <h3>Energy Drink</h3>
+                    <div class="product-details">
+                    <span>₹30</span>
+                    </div>
+                    <button type="button" data-name="Energy Drink" data-price="30">Select</button>
+                </article> 
+
+                <article class="product-card" data-product-id="10">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 3</span> 
+                      <img src="Asset/donut.png" alt="Donut">
+                    </div>
+                    <div class="product-info">
+                    <h3>Little Donut</h3>
+                    <div class="product-details">
+                    <span>₹25</span>
+                    </div>
+                    <button type="button" data-name="Little Donut" data-price="25">Select</button>
+                </article> 
+
+                <article class="product-card" data-product-id="11">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 4</span> 
+                      <img src="Asset/bar.png" alt="Granalo Bar">
+                    </div>
+                    <div class="product-info">
+                    <h3>Granalo Bar</h3>
+                    <div class="product-details">
+                    <span>₹30</span>
+                    </div>
+                    <button type="button" data-name="Granalo Bar" data-price="30">Select</button>
+                </article> 
+
+                <article class="product-card" data-product-id="12">
+                    <div class="product-image">
+                     <span class="stock-badge">STOCK: 6</span> 
+                      <img src="Asset/lollipop.png" alt="Lollipop">
+                    </div>
+                    <div class="product-info">
+                    <h3>Lollipop</h3>
+                    <div class="product-details">
+                    <span>₹5</span>
+                    </div>
+                    <button type="button" data-name="Lollipop" data-price="5">Select</button>
+                </article> 
+            </div>       
+             
+          <div class="product-note">
+           <strong>Explore the collection</strong>
+           <p>Scroll to see more products. Stock is shown on each product card.</p>
+          </div>
+
+        </section>
+
+        <section id="checkout">
+  <p class="section-label">02 / YOUR ORDER</p>
+  <h2>Checkout</h2>
+
+  <div class="order-summary">
+    <div class="empty-order" id="empty-order">
+      <span class="empty-icon">+</span>
+      <div class="empty-copy">
+        <p>Nothing selected yet</p>
+        <small>Pick a product to begin</small>
+      </div>
+      <span class="empty-price">--</span>
+    </div>
+
+    <div class="selected-order" id="selected-order" hidden>
+      <img id="selected-image" src="" alt="" hidden>
+
+      <div class="selected-copy">
+        <p id="selected-name"></p>
+        <p id="stock-note" hidden>
+          <span id="selected-stock">0</span>
+          available · one per purchase
+        </p>
+      </div>
+
+      <p id="selected-price">₹0</p>
+    </div>
+  </div>
+
+  <div class="wallet-box">
+    <div class="wallet-top">
+      <div>
+        <p class="wallet-title">MY WALLET</p>
+        <p class="wallet-balance">₹<span id="wallet-balance">0</span></p>
+        <small>Available balance</small>
+      </div>
+
+      <button type="button" id="open-topup-button">
+        Top up +
+      </button>
+    </div>
+
+     <p id="topup-message" class="topup-message" aria-live="polite"></p>
+
+  <div class="wallet-payment">
+    <div class="wallet-line">
+      <span>Product price</span>
+      <span id="wallet-product-price">₹0</span>
+    </div>
+
+        <label class="pay-amount-label" for="pay-amount">
+  Enter product price to pay
+</label>
+
+<input
+  type="number"
+  id="pay-amount"
+  placeholder="Enter amount"
+>
+
+    <div class="wallet-line">
+      <span>Payment status</span>
+      <span id="wallet-amount-status">Select a product</span>
+    </div>
+
+    <button type="button" id="buy-button" disabled>
+      Buy with wallet
+    </button>
+
+    <button type="button" id="cancel-button">
+      Cancel
+    </button>
+
+  <p class="checkout-note">
+  Enter the product price above, then pay using your wallet.
+</p>
+
+  </div>
+</section>
+        </div>
+
+      <section id="result">
+            <div class="result-icon" id="result-icon">✳</div>
+
+            <div>
+                <p id="result-message">Ready when you are</p>
+                <p id="change-details">Your last transactions will appear here.</p>
+            </div>
+             <span id="result-status"></span>
+        </section>
+
+        <section id="machine-status" class="machine-status">
+            <div class="status-heading">
+            <P>03 / MACHINE STATUS</P>
+            <h2>Behind the counder</h2>
+            </div> 
+       
+            <div class="status-cards">
+         <article class="status-card">
+      <h3>Successful Sales</h3>
+      <p class="status-number"><span id="sales-count">0</span></p>
+      <small>items dispensed</small>
+         </article>
+
+         <article class="status-card">
+      <h3>Total Sales Value</h3>
+      <p class="status-number">₹<span id="sales-total">0</span></p>
+      <small>product value only</small>
+          </article>
+        </div>      
+        </section>
+    </main>
+
+    <footer class="site-footer">
+  <p>© 2026 Vendly. All rights reserved.</p>
+  <p>Smart Vending Machine </p>
+</footer>
+
+<dialog id="help-dialog">
+  <h2>How to use Vendly</h2>
+
+  <ol>
+    <li>Select a product you want to buy.</li>
+    <li>Check your wallet balance.</li>
+    <li>Click Top up to add money if your balance is low.</li>
+    <li>Enter the exact product price in the payment box.</li>
+    <li>Click Buy with wallet to purchase the product.</li>
+    <li>Click Cancel to cancel your selection.</li>
+  </ol>
+
+  <button id="close-help" type="button">Close</button>
+</dialog>
+
+  <!-- Top up popup -->
+<dialog id="topup-dialog">
+  <div class="popup-header">
+    <h2>Top up wallet</h2>
+    <button type="button" id="close-topup">×</button>
+  </div>
+
+  <p>Add money to your wallet.</p>
+
+  <label for="topup-amount">Enter amount</label>
+  <input
+    type="number"
+    id="topup-amount"
+    min="1"
+    placeholder="₹ Enter amount"
+  >
+
+  <button type="button" id="topup-button">
+    Confirm Top up
+  </button>
+
+  <p id="popup-message"></p>
+</dialog>
+
+<dialog id="reset-dialog">
+  <h2>Reset Machine?</h2>
+
+  <p>Do you want to reset Stock, Wallet and Sales values?</p>
+
+  <div class="reset-actions">
+    <button type="button" id="confirm-reset">Okey</button>
+    <button type="button" id="close-reset">Close</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+        
+</body>
+</html>
